@@ -4,9 +4,7 @@
 
 **Senior Software Engineer — JavaScript & TypeScript**
 
-![Experience](https://img.shields.io/badge/15%2B-years%20of%20experience-0E75B6?style=flat-square)
-![Location](https://img.shields.io/badge/Bogot%C3%A1-Colombia-blue?style=flat-square)
-![Availability](https://img.shields.io/badge/Available%20for-new%20opportunities-2EA44F?style=flat-square)
+`15+ years of experience` · `Bogotá, Colombia` · `Available for new opportunities`
 
 [LinkedIn](https://www.linkedin.com/in/valentinrios/) · [GitHub](https://github.com/valentinrios)
 
