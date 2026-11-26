@@ -8,7 +8,7 @@
 
 `15+ years of experience` · `Bogotá, Colombia` · `Available for new opportunities`
 
-[LinkedIn](https://www.linkedin.com/in/valentinrios/) · [Email](mailto:valentinriosdev@gmail.com) · [GitHub](https://github.com/valentinrios)
+[LinkedIn](https://www.linkedin.com/in/valentinrios/) · [GitHub](https://github.com/valentinrios)
 
 </div>
 
@@ -64,5 +64,4 @@ Spanish (native or bilingual) · English (professional working proficiency)
 ## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/valentinrios/) — professional profile and articles
-- [Email](mailto:valentinriosdev@gmail.com)
 - [GitHub](https://github.com/valentinrios) — code, experiments, and open-source work
